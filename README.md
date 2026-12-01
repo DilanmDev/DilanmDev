@@ -23,7 +23,7 @@ Soy **Dilan Hernández**, **Desarrollador de Software en formación (Tecnólogo 
 He desarrollado aplicaciones con **Java, Spring Boot y Thymeleaf**, así como plataformas web ligeras con **HTML, CSS y JavaScript**, cuidando siempre el orden, la experiencia de usuario y la eficiencia en costos de infraestructura.
 
 ### Información del perfil
-- **Ubicación:** Buga, Valle del cauca, Colombia 🇨🇴
+- **Ubicación:** Buga, Valle del cauca, Colombia
 - **Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO) — SENA
 - **Estado:** Etapa práctica
 - **Disponibilidad:** Abierto a oportunidades laborales y proyectos web freelance
