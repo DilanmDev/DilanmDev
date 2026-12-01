@@ -75,8 +75,6 @@ Plataforma web B2B diseñada con arquitectura ligera a costo \$0 en servidores y
 <h2 align="center">ESTADÍSTICAS DE GITHUB</h2>
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=DilanmDev&show_icons=true&bg_color=00000000&title_color=7FA650&icon_color=7FA650&text_color=FFFFFF&hide_border=true&locale=es" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilanmDev&layout=compact&bg_color=00000000&title_color=7FA650&text_color=FFFFFF&hide_border=true&locale=es" alt="Top Languages" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com/?user=DilanmDev&background=00000000&ring=7FA650&fire=7FA650&currStreakLabel=7FA650&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true" alt="GitHub Streak" />
 </div>
